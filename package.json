@@ -46,7 +46,7 @@
     "vue-html-loader": "^1.2.3",
     "vue-loader": "7.1.7",
     "webpack": "^1.13.2",
-    "webpack-dev-server": "^1.16.0"
+    "webpack-dev-server": "^5.2.5"
   },
   "browserify": {
     "transform": [
